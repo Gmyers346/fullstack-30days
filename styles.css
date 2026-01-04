@@ -1,5 +1,68 @@
 body {
     font-family:'Times New Roman', Times, serif;
-    padding: 10%;
-    background-color: aqua;
+    background-color: rgb(255, 153, 0);
+    line-height: 15pt;
+    display: flex;
+    flex-wrap: nowrap;
+}
+container {
+    max-width: 80%;
+    padding: 5%;
+    border: 5pt;
+    border-color: black;
+}
+section {
+    margin-bottom: 5pt;
+    gap: medium;
+}
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: medium;
+}
+a {
+    text-decoration: none;
+    border: 1px solid black;
+    padding: 10pt;
+    margin-right: 3pt;
+    margin-left: 3pt;
+    border-style: inset;
+}
+.project-card1 {
+    border: 2px solid black;
+    font-style: italic;
+    display: flex;
+    flex-direction: column;
+    gap: medium;
+    margin-bottom: 5pt;
+}
+.project-card2 {
+    border: 2px solid black;
+    font-style: italic;
+    display: flex;
+    flex-direction: column;
+    gap: medium;
+}
+.project-card2 h3 {
+    text-align: center;
+}
+.project-card2 p {
+    text-align: center;
+}
+.project-card1 h3 {
+    text-align: center;
+}
+.project-card1 p {
+    text-align: center;
+}
+#projects { 
+    display: flex;
+    flex-direction: column;
+    gap: medium;
+}
+header h1 {
+    display: flex;
+    justify-content: center;
+    padding-top: 2%;
 }
